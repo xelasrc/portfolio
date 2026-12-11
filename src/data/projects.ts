@@ -14,6 +14,7 @@ export type Project = {
   note?: string;
   features?: string[];
   screenshots?: { src: string; caption: string }[];
+  portraitScreenshots?: boolean;
 };
 
 
@@ -34,12 +35,21 @@ const projects: Project[] = [
       "Drop sets and partial reps, with drop-set chains grouped under their parent set",
       "Cardio logging, standalone or alongside a strength workout",
       "History calendar with separate strength and cardio rings per day",
-      "Per-exercise stats and progress tracking",
+      "Per-exercise stats - personal records (best volume set and 1RM) and every previous session",
       "Friends system - send requests by email and view friends' completed workouts",
       "Row Level Security on every table so users only see their own data and their accepted friends'",
       "Custom exercise manager on top of a built-in exercise catalogue",
       "Unfinished workouts surfaced on the home screen so nothing is lost",
       "Dark and light modes matched to a Figma design",
+    ],
+    portraitScreenshots: true,
+    screenshots: [
+      { src: "/screenshots/lifta/home.png", caption: "Home screen (light mode)" },
+      { src: "/screenshots/lifta/workout.png", caption: "Live workout" },
+      { src: "/screenshots/lifta/new-set.png", caption: "Logging a set" },
+      { src: "/screenshots/lifta/history.png", caption: "History calendar" },
+      { src: "/screenshots/lifta/stats.png", caption: "Exercise records and history" },
+      { src: "/screenshots/lifta/social.png", caption: "Friends" },
     ],
   },
   {
@@ -64,11 +74,11 @@ const projects: Project[] = [
       "Authors can only see and edit their own drafts",
     ],
     screenshots: [
-      { src: "/screenshots/travel-blog-home.png", caption: "Post feed" },
-      { src: "/screenshots/travel-blog-post.png", caption: "Published post with photo gallery" },
-      { src: "/screenshots/travel-blog-editor.png", caption: "Post editor" },
-      { src: "/screenshots/travel-blog-framing.png", caption: "Cover photo framing tool" },
-      { src: "/screenshots/travel-blog-comments.png", caption: "Threaded comments" },
+      { src: "/screenshots/travel-blog/home.png", caption: "Post feed" },
+      { src: "/screenshots/travel-blog/post.png", caption: "Published post with photo gallery" },
+      { src: "/screenshots/travel-blog/editor.png", caption: "Post editor" },
+      { src: "/screenshots/travel-blog/framing.png", caption: "Cover photo framing tool" },
+      { src: "/screenshots/travel-blog/comments.png", caption: "Threaded comments" },
     ],
   },
   {
@@ -93,10 +103,10 @@ const projects: Project[] = [
       "Mobile-friendly with brutalist cream/orange design",
     ],
     screenshots: [
-      { src: "/screenshots/deasil-home.png", caption: "Landing page" },
-      { src: "/screenshots/deasil-game.png", caption: "Game in progress" },
-      { src: "/screenshots/deasil-summary.png", caption: "Article summary reveal" },
-      { src: "/screenshots/deasil-archive.png", caption: "Calendar archive" },
+      { src: "/screenshots/deasil/home.png", caption: "Landing page" },
+      { src: "/screenshots/deasil/game.png", caption: "Game in progress" },
+      { src: "/screenshots/deasil/summary.png", caption: "Article summary reveal" },
+      { src: "/screenshots/deasil/archive.png", caption: "Calendar archive" },
     ],
   },
   {

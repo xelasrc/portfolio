@@ -77,14 +77,20 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         {project.screenshots && project.screenshots.length > 0 && (
           <div className="mb-16">
             <p className="font-mono text-accent text-xs tracking-widest uppercase mb-6">// Screenshots</p>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div
+              className={
+                project.portraitScreenshots
+                  ? "grid grid-cols-2 md:grid-cols-3 gap-4"
+                  : "grid grid-cols-1 md:grid-cols-2 gap-4"
+              }
+            >
               {project.screenshots.map((s) => (
                 <div key={s.src} className="border border-border overflow-hidden">
                   <Image
                     src={s.src}
                     alt={s.caption}
-                    width={1200}
-                    height={800}
+                    width={project.portraitScreenshots ? 1179 : 1200}
+                    height={project.portraitScreenshots ? 2556 : 800}
                     className="w-full h-auto object-cover"
                   />
                   <p className="font-mono text-muted text-xs px-4 py-2 border-t border-border">
