@@ -57,10 +57,10 @@ ${formatProjectsForContext()}
 
 TECHNICAL SKILLS:
 Languages: Python, TypeScript, JavaScript, Java, SQL
-Frontend: React, Next.js, React Native, Tailwind CSS
-Backend: FastAPI, Node.js, Firebase
+Frontend: React, Next.js, Tailwind CSS, PWAs
+Backend: FastAPI, Node.js, Supabase
 AI/ML: Azure OpenAI API, Claude API, Anthropic API, LLM integration, RAG systems, vector databases (pgvector), Ollama, prompt engineering
-Data: PostgreSQL, data pipelines, pandas, data cleaning
+Data: PostgreSQL (incl. Row Level Security), data pipelines, pandas, data cleaning
 Infrastructure: Self-hosting (Raspberry Pi), Tailscale VPN, GitHub Actions, CI/CD, Vercel, Azure
 Tools: Git, Clerk (auth), REST APIs
 
