@@ -4,8 +4,8 @@ import { Code2, Layers, Brain, Wrench, GitBranch, Sparkles } from "lucide-react"
 const skills = [
   { category: "Languages", icon: Code2, items: ["Python", "TypeScript", "Java", "JavaScript", "SQL"] },
   { category: "Frameworks", icon: Layers, items: ["React", "FastAPI", "Next.js", "Node.js"] },
-  { category: "AI & Data", icon: Brain, items: ["Claude API", "Azure OpenAI", "LLM Integration", "Data Pipelines", "ML Modelling"] },
-  { category: "Tools", icon: Wrench, items: ["Supabase", "Azure", "GitLab", "GitHub", "Vercel"] },
+  { category: "AI & Data", icon: Brain, items: ["Claude API", "Claude Code", "Azure OpenAI", "LLM Integration", "Data Pipelines", "ML Modelling"] },
+  { category: "Tools", icon: Wrench, items: ["Supabase", "Docker", "Azure", "GitHub", "Vercel"] },
   { category: "Practices", icon: GitBranch, items: ["Agile / Scrum", "REST APIs", "Code Review", "Data Modelling"] },
   { category: "Learning", icon: Sparkles, items: ["RAG Systems", "Vector DBs", "LangChain", "AI Agents"] },
 ];

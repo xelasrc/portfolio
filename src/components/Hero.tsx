@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { fadeUp, stagger } from "@/utils/motion";
+import { ArrowRight, FileDown } from "lucide-react";
 
 export default function Hero() {
   return (
@@ -25,6 +26,30 @@ export default function Hero() {
           Fresh software engineering graduate with real-world AI experience and a genuine passion for the space. 
           I build things in my own time because I actually enjoy it.
         </motion.p>
+
+        <motion.div variants={fadeUp} className="flex flex-wrap gap-3">
+          <a
+            href="#projects"
+            className="flex items-center gap-2 px-5 py-3 bg-accent text-bg font-mono text-xs tracking-widest uppercase hover:bg-bright transition-colors"
+          >
+            View projects
+            <ArrowRight size={13} />
+          </a>
+          <a
+            href="/CV_AW.pdf"
+            download="Alexander_Wells_CV.pdf"
+            className="flex items-center gap-2 px-5 py-3 border border-accent text-accent font-mono text-xs tracking-widest uppercase hover:bg-accent hover:text-bg transition-colors"
+          >
+            <FileDown size={13} />
+            Download CV
+          </a>
+          <a
+            href="#contact"
+            className="flex items-center gap-2 px-5 py-3 border border-border text-muted font-mono text-xs tracking-widest uppercase hover:text-bright hover:border-bright transition-colors"
+          >
+            Get in touch
+          </a>
+        </motion.div>
       </motion.div>
 
       <motion.div

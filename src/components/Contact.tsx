@@ -9,7 +9,7 @@ const links = [
   },
   {
     label: "LinkedIn ↗",
-    href: "https://linkedin.com/in/alexander-wells-b0a5aa309",
+    href: "https://www.linkedin.com/in/alexander-wells-nz/",
     target: "_blank",
     icon: Linkedin,
   },
@@ -33,7 +33,7 @@ export default function Contact() {
       <Reveal>
         <p className="font-mono text-accent text-xs tracking-widest mb-2">// 06. Contact</p>
         <h2 className="font-syne font-bold text-bright text-3xl md:text-4xl tracking-tight mb-3">Get in touch</h2>
-        <p className="text-muted mb-16 max-w-md">Graduating May 2026 · Actively looking for graduate opportunities.</p>
+        <p className="text-muted mb-16 max-w-md">Graduated · Available now · Actively looking for graduate opportunities.</p>
       </Reveal>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-lg">

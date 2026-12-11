@@ -56,7 +56,8 @@ export default function AskAlex() {
       });
 
       const data = await res.json();
-      setMessages([...updated, { role: "assistant", content: data.message }]);
+      const content = res.ok && data.message ? data.message : data.error ?? "Something went wrong. Try again in a moment.";
+      setMessages([...updated, { role: "assistant", content }]);
     } catch {
       setMessages([...updated, { role: "assistant", content: "Something went wrong. Try again in a moment." }]);
     } finally {

@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import projects from "@/data/projects";
 import Link from "next/link";
@@ -6,6 +7,28 @@ import { ArrowLeft, Github, ExternalLink } from "lucide-react";
 
 export function generateStaticParams() {
   return projects.map((p) => ({ slug: p.slug }));
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const project = projects.find((p) => p.slug === slug);
+  if (!project) return {};
+
+  const title = `${project.title} — Alexander Wells`;
+  // Landscape screenshots make good link previews; phone ones fall back to the site image
+  const image = !project.portraitScreenshots ? project.screenshots?.[0] : undefined;
+
+  return {
+    title,
+    description: project.description,
+    openGraph: {
+      title,
+      description: project.description,
+      url: `/projects/${project.slug}`,
+      siteName: "Alexander Wells",
+      images: image ? [{ url: image.src, alt: image.caption }] : ["/opengraph-image"],
+    },
+  };
 }
 
 export default async function ProjectPage({ params }: { params: Promise<{ slug: string }> }) {
